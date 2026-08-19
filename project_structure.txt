@@ -1,0 +1,13 @@
+project-name/
+├── settings.gradle.kts
+├── build.gradle.kts
+└── src/
+    ├── main/
+    │   ├── java/
+    │   │   └── [your .java files or more subfolders here]
+    │   └── resources/
+    │       └── [your resource files here (only present in some labs/exams)]
+    └── test/
+        ├── java/
+        │   └── [test files here (ex. UnitCardTest.java)]
+        └── resources/
