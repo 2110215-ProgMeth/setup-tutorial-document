@@ -12,6 +12,8 @@ jobs:
         with:
           root_file: document.tex
           latexmk_use_xelatex: true
+          extra_fonts: |
+            ./fonts/*.ttf
       - name: Upload PDF file
         uses: actions/upload-artifact@v5
         with:
